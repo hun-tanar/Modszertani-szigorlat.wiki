@@ -1,4 +1,4 @@
-Szakmodszertani alapismeretek
+# Szakmodszertani alapismeretek
 
 1. A szakmódszertan tárgya, célja és szerepe a műszaki/közgazdasági/kereskedelmi szakképzésben (Szakmódszertan fogalma, helye a neveléstudomány rendszerében, hatékony oktatási módszerek és csoportosításuk az OKJ szakképesítések oktatási folyamatában)
 2. A didaktikai feladatok és az óratípusok, a didaktikai feladatok, alapelvek és a tanítási módszer kapcsolata a szakképzésben (Ismeretelsajátítás, ismeretek elmélyítése, ismeretek alkalmazása, az ismeretelsajátítás mélységének ellenőrzése. Hagyományos módszerek: frontális, egyéni, párban végzett munka; korszerű módszerek: csoportmunka, kooperatív munkaformák, projektmunka.)
@@ -13,10 +13,10 @@ Szakmodszertani alapismeretek
 
 11. Az ellenőrzés, értékelés szerepe a műszaki/közgazdasági/kereskedelmi szakmák tanítási-tanulási folyamatában (Értékelés, ellenőrzés, osztályozás, fogalmak, kapcsolat, a korszerű ellenőrzés formái: szóbeli, írásbeli és szimultán. Az értékelés funkciói a szakmai specialitás tükrében, kedvező pedagógiai feltételei, formái, pszichológiai vonatkozásai, problémái.)
 12. A tanulói teljesítménymérés típusai műszaki/közgazdasági/kereskedelmi szakképesítésben (Nemzetközi és hazai mérések, szakképzést érintő országos mérések. A központi és intézményi szintű tanulói teljesítménymérések, így: modulvizsga, szakmai érettségi, komplex szakképesítő vizsga jellemzői.)
-13.A folyamatos szakmai-pedagógiai fejlődés biztosításának lehetőségei a műszaki/közgazdasági/kereskedelmi szakképesítésben (Pedagógus előmeneteli rendszer, pedagógus továbbképzési rendszer, intézményen belüli funkciók, feladatkörök, fejlődési lehetőségek)
+13. A folyamatos szakmai-pedagógiai fejlődés biztosításának lehetőségei a műszaki/közgazdasági/kereskedelmi szakképesítésben (Pedagógus előmeneteli rendszer, pedagógus továbbképzési rendszer, intézményen belüli funkciók, feladatkörök, fejlődési lehetőségek)
 
 
-Digitalis Pedagogia
+# Digitalis Pedagogia
 
 1. Az Információs és Kommunikációs Technológia (IKT) fogalma, területei, fejlődésének főbb szakaszai az oktatásban történő alkalmazás szempontjából
 2. Az oktatási eszközök, taneszközök funkciója a tanulás-tanítás folyamatában, az oktatási eszközök generációi
