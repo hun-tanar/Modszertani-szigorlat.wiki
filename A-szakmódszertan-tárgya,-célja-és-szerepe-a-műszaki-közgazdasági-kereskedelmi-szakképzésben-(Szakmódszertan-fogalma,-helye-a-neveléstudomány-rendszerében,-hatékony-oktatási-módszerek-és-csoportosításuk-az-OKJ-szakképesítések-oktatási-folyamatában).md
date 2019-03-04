@@ -1,0 +1,1 @@
+A szakmódszertan tárgya, célja és szerepe a műszaki/közgazdasági/kereskedelmi szakképzésben (Szakmódszertan fogalma, helye a neveléstudomány rendszerében, hatékony oktatási módszerek és csoportosításuk az OKJ szakképesítések oktatási folyamatában)
